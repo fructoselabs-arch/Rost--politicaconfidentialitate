@@ -1,18 +1,236 @@
 <!doctype html>
 <html lang="ro">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rost · Confidențialitate</title><style>body{max-width:820px;margin:40px auto;padding:0 22px;background:#f5f2e9;color:#253c33;font:17px/1.7 system-ui}h1{font-size:32px}h2{font-size:22px;margin-top:32px}a{color:#235c4a}p{overflow-wrap:anywhere}</style></head>
-<body><nav aria-label="Language"><a href="privacy-ro.html" lang="ro">Română</a> · <a href="index.html" lang="en">English</a></nav>
-<main><h1>Politica de confidențialitate Rost</h1><p>2026-11-11 · Rost 1.4.3<br>FructoseLabs · <a href="mailto:fructoselabs@gmail.com">fructoselabs@gmail.com</a></p>
-<h2>Date financiare locale</h2><p>Editor: FructoseLabs. Suport și confidențialitate: <a href="mailto:fructoselabs@gmail.com">fructoselabs@gmail.com</a>. Datele financiare, categoriile, planurile, facturile, obiectivele, creditele și moneda se păstrează în spațiul privat al aplicației pe telefon. Calculele, recomandările și analiza notificărilor rulează local. Nu există cont, conectare la bancă sau AI online. Funcțiile de buget și analiza notificărilor nu trimit date de analiză ori rapoarte automate de erori. Datele SDK-ului publicitar sunt descrise mai jos. Rost nu citește SMS-uri, contacte sau fotografii, nu cere permisiunea de localizare a dispozitivului și nu folosește servicii de accesibilitate. Internetul este folosit pentru cursul valutar opțional și reclame; bugetul și recunoașterea plăților funcționează și offline.</p>
-<h2>Notificări opționale</h2><p>Funcțiile pentru notificări sunt oprite inițial. Notarea rapidă salvează suma și comerciantul opțional scrise de tine în notificarea Rost și modifică imediat soldul. Nu cere acces la notificările altor aplicații. Categoria necunoscută poate fi aleasă ulterior fără o a doua scădere. Detectarea cere acord explicit în Rost, aplicații sursă selectate și acces Android separat. Android acordă acces larg; Rost verifică sursa înainte de citirea conținutului și ignoră aplicațiile neselectate. Lista arată aplicațiile cu pictogramă de lansare vizibile pentru Rost. Nimic nu este selectat automat. Detectarea nu funcționează în modul demonstrativ și nu monitorizează NFC-ul în sine.</p>
-<h2>Prelucrare și câmpuri păstrate</h2><p>Titlurile, textul obișnuit și extins și liniile de text ale notificărilor din aplicațiile alese sunt reunite temporar pe telefon, într-o coadă limitată de lucru în fundal. Copiile repetate de afișare sunt eliminate când pot fi identificate. Regulile locale analizează contextul pentru a deosebi suma plății de sold, echivalent valutar, comision sau alte numere. Acesta este un analizor contextual local, nu un model lingvistic generativ, și nu folosește un serviciu AI online. Câmpurile originale ale notificării nu sunt salvate în fișiere, jurnalizate sau trimise online. Conținutul ascuns ori nesigur, tranzacțiile neeligibile și sumele care nu pot fi stabilite fidel sunt ignorate. Plata recunoscută trebuie să aibă moneda bugetului; Rost nu face o conversie valutară implicită. Soldurile și echivalentele valutare identificate nu sunt păstrate. Compatibilitatea cu orice bancă, formulare sau telefon nu este garantată. Rost păstrează suma plății, comerciantul când poate fi identificat, data, categoria, identificatorul opac, originea înregistrării și, pentru propuneri, marcajul de posibil duplicat. Dacă suma poate fi identificată, dar comerciantul nu, se poate păstra o propunere cu câmpul comerciant gol, pentru verificare manuală; Rost nu inventează un comerciant.</p>
-<h2>Verificare și salvare automată</h2><p>Inițial, plățile detectate sunt propuneri și modifică soldul numai după confirmare. Poți corecta suma propunerii și poți alege explicit asocierea cu o factură planificată neplătită potrivită. Salvarea automată este o opțiune separată, oprită inițial, cu acord propriu. Înregistrează imediat cheltuiala numai pentru o plată clar finalizată, cu un comerciant identificabil a cărui categorie a fost confirmată anterior de tine, fără posibil duplicat și fără factură planificată neplătită potrivită. Sugestiile generale din cuvinte-cheie sau istoric nu sunt suficiente. Celelalte plăți recunoscute rămân de verificat; notificările cu echivalent valutar și plățile fără comerciant identificabil rămân propuneri. Cheltuielile automate pot fi editate sau șterse din Activitate. Categoria confirmată creează o regulă locală numai când comerciantul este cunoscut.</p>
-<h2>Date tehnice locale</h2><p>Registrul separat pentru duplicate păstrează cel mult 2.000 de identificatori SHA-256 și momentele prelucrării. Înregistrările mai vechi de șapte zile sunt eliminate la următoarea utilizare sau captură, nu printr-un temporizator când aplicația nu este folosită. Identificatorii opaci ai propunerilor sau tranzacțiilor rămân cu acestea. Aplicațiile alese, comutatoarele și un cod aleatoriu împotriva dublării răspunsurilor rapide sunt preferințe separate. Diagnosticul păstrează numai ultimul cod de stare și momentul lui, fără text, sumă, comerciant sau sursă. Starea conectării serviciului este temporară. Tema și limba sunt preferințe locale. Refacerea notificării rapide după repornire sau actualizare folosește RECEIVE_BOOT_COMPLETED și opțiunea deja activată; nu activează detectarea. Android poate permite eliminarea notificărilor permanente.</p>
-<h2>Monedă, backup și protecție</h2><p>Limba nu schimbă sumele. O singură monedă se aplică întregului buget. Pentru date existente, schimbarea monedei cere previzualizare și confirmare; toate sumele financiare stocate se convertesc și se rotunjesc la două zecimale. Solicitarea online opțională trimite doar codurile monedelor sursă și destinație la <a href="https://api.frankfurter.dev">https://api.frankfurter.dev</a> prin HTTPS. Furnizorul și operatorii rețelei sale primesc inevitabil adresa IP publică și metadatele tehnice ale cererii. Rost nu trimite sume, comercianți, notificări, înregistrări financiare, identificatori de cont sau publicitari către serviciul valutar. Cursurile zilnice sunt de referință, nu cursuri bancare sau de tranzacționare garantate. Se afișează data cursului; sunt respinse cursurile nevalide, viitoare sau mai vechi de 10 zile. Nu se păstrează un istoric persistent al cursurilor. Fără conexiune apare un mesaj și nu se efectuează conversia automată; introducerea manuală a cursului rămâne disponibilă. Informații despre furnizor: <a href="https://frankfurter.dev/">https://frankfurter.dev/</a>. Păstrarea datelor tehnice la furnizor este controlată de acesta, nu de Rost; nu putem promite ștergerea imediată a jurnalelor sale de acces. JSON, schema 10, include datele financiare, moneda, propunerile, regulile pentru comercianți și identificatorii/momentele pentru duplicate. Nu include setările notificărilor, aplicațiile alese, diagnosticul, permisiunile Android, tema sau limba. CSV include tranzacțiile și moneda. Backupul automat Android este dezactivat. Tu alegi destinațiile exporturilor; fișierele sunt în clar, fără criptare proprie. Importul înlocuiește datele financiare după confirmare. Destinațiile cloud au condiții proprii. Nu există PIN sau blocare biometrică proprie; protecția depinde de Android și telefon. Nu putem recupera datele pierdute fără backupul tău.</p>
-<h2>Control și ștergere</h2><p>Oprești detectarea din Setări și revoci separat accesul din Android. Oprirea unei opțiuni păstrează cheltuielile și propunerile anterioare. Poți șterge o propunere sau tranzacție ori regulile explicite pentru comercianți; sugestiile din istoric pot continua. Șterge toate datele elimină datele financiare, propunerile, regulile, registrul de duplicate și diagnosticul, oprește opțiunile de notificare și golește aplicațiile alese. Limba și tema pot rămâne. Ștergerea datelor din Android sau dezinstalarea elimină și preferințele locale. Copiile exportate se șterg separat.</p>
-<h2>Suport și modificări</h2><p>Dacă ne scrii, Gmail primește adresa, mesajul și atașamentele tale; Rost nu trimite automat baza de date. Folosim corespondența numai pentru soluționarea solicitării. După soluționare, ștergem mesajele primite, răspunsurile și atașamentele din cont și din coșul de gunoi, fără arhivă separată ori copii descărcate. Copiile din contul tău și păstrarea temporară de către Google nu sunt sub controlul nostru. Ne poți solicita informații sau ștergerea corespondenței. Evită trimiterea datelor bancare ori backupurilor complete dacă nu sunt necesare. Actualizăm politica și explicațiile din aplicație când se schimbă prelucrarea datelor, inclusiv înainte de introducerea sincronizării sau a altor servicii online.</p>
-<h2>Reclame și opțiuni de confidențialitate</h2><p>Rost 1.4.3 folosește Google Mobile Ads (AdMob) pentru bannere în secțiunile Acasă, Rapoarte, Plan lunar și Tranzacții și Google User Messaging Platform (UMP) pentru opțiunile de confidențialitate. Toate cererile de reclame folosesc protecțiile Google pentru adolescenți, care dezactivează reclamele personalizate și remarketingul. Rost nu îți cere și nu stochează vârsta. SDK-ul publicitar poate colecta și partaja adresa IP a dispozitivului (care poate indica locația aproximativă), interacțiuni cu aplicația și reclamele, informații de diagnostic și identificatori de dispozitiv sau cont, inclusiv identificatorul publicitar Android și app set ID, pentru publicitate, măsurare și prevenirea fraudei. Datele trimise de acest SDK sunt criptate în tranzit prin TLS. Rost nu transmite înregistrări financiare, sume, comercianți, bugete sau conținutul notificărilor în cererile de reclame. Unde este necesar, Rost afișează un mesaj de consimțământ înainte de a solicita reclame. Când sunt disponibile, folosește opțiunile de confidențialitate pentru reclame din Setări pentru a verifica sau schimba alegerile. Poți și reseta ori șterge identificatorul publicitar din setările Android. Google gestionează datele sale și păstrarea lor conform <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>; ștergerea datelor locale Rost nu șterge datele deja prelucrate de Google. Preferințele pentru intro și teme se păstrează local.</p>
-<h2>Asistentul pentru estimări</h2><p>această setare locală este oprită inițial. Când este activată, pregătește propuneri din perioade bugetare încheiate, pentru verificare. Estimările sunt adăugate numai după acceptare explicită; sumele manuale existente sunt protejate. Oprirea ascunde propunerile noi din istoric și proiecțiile de ritm, păstrând planurile salvate. Preferința nu este inclusă în backupurile financiare.</p>
-<h2>Surse și rambursări</h2><p>sumele folosite din rezerve externe, carduri sau alte surse, denumirile, datele și rambursările înregistrate se păstrează doar în fișierul financiar local și backupul JSON. Funcția nu se conectează la bancă și nu inițiază plăți. Sursele modifică disponibilul separat de venituri; rambursarea nu numără cumpărătura inițială a doua oară. Exportul CSV conține doar tranzacțiile.</p>
-</main></body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#174e43">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Rost · Politica de confidențialitate · FructoseLabs</title>
+<meta name="description" content="Bugetul și documentele tale sunt analizate pe telefon. Aici afli ce păstrează Rost, ce date tehnice primesc serviciile externe și cum îți poți șterge datele.">
+<link rel="canonical" href="https://fructoselabs-arch.github.io/Rost--politicaconfidentialitate/privacy-ro.html">
+<link rel="alternate" hreflang="ro" href="https://fructoselabs-arch.github.io/Rost--politicaconfidentialitate/privacy-ro.html">
+<link rel="alternate" hreflang="en" href="https://fructoselabs-arch.github.io/Rost--politicaconfidentialitate/">
+<link rel="alternate" hreflang="x-default" href="https://fructoselabs-arch.github.io/Rost--politicaconfidentialitate/">
+<style>
+:root{color-scheme:light;--bg:#fafbf7;--paper:#fff;--ink:#172e29;--muted:#4b655c;--green:#195b4c;--line:#dbe5dc;--pale:#edf4e9;--lime:#dcefad;--deep:#174e43}
+*{box-sizing:border-box}
+html{scroll-padding-top:1.75rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.045rem/1.68 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
+[hidden]{display:none}
+a{color:var(--green);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #b66b14;outline-offset:4px}
+.wrap{width:min(69rem,91%);margin-inline:auto}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:1.45rem 0}
+.brand{display:inline-flex;align-items:center;gap:.68rem;color:var(--ink);font-size:1.55rem;font-weight:760;letter-spacing:-.05em;line-height:1;text-decoration:none}
+.brand svg{height:2.45rem;width:2.45rem;border-radius:.72rem}
+.lang{display:flex;align-items:center;padding:3px;border:1px solid var(--line);border-radius:1.6rem;background:var(--paper)}
+.lang a{font-size:.875rem;line-height:1.1;font-weight:620;padding:.65rem .95rem;text-decoration:none;color:var(--muted);border-radius:1.5rem}
+.lang a[aria-current]{background:var(--deep);color:#fff}
+.head{position:relative;padding:clamp(1.6rem,4vw,3.8rem);border-radius:1.7rem;background:var(--deep);color:white;overflow:hidden;isolation:isolate}
+.head-mark{position:absolute;z-index:-1;right:-2rem;top:50%;transform:translateY(-50%);width:32%;height:auto;color:#a6dcb7;opacity:.13}
+.eyebrow{display:flex;align-items:center;gap:.6rem;font-size:.81rem;font-weight:700;letter-spacing:.065em;color:var(--lime);text-transform:uppercase}
+.eyebrow svg{flex:none}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(2rem,4.6vw,3.45rem);line-height:1.09;letter-spacing:-.044em;font-weight:670;margin:.95rem 0 1.1rem;max-width:100%;text-wrap:balance}
+.head p{max-width:43rem;font-size:clamp(1rem,1.8vw,1.18rem);line-height:1.57;color:#f0f9f1}
+.head .date{font-size:.87rem;font-variant-numeric:tabular-nums;margin-top:1.3rem;color:#d4eade}
+.layout{display:grid;grid-template-columns:16.5rem minmax(0,1fr);gap:clamp(2rem,6vw,5.25rem);padding:3rem .55rem 0}
+aside nav{position:sticky;top:1.5rem;max-height:calc(100vh - 3rem);overflow:auto}
+.nav-title,summary{font-size:.85rem;font-weight:720;letter-spacing:.065em;color:var(--muted);text-transform:uppercase}
+.menu{list-style:none;padding:0;margin:.6rem 0 1.3rem}
+.menu a{display:flex;gap:.7rem;align-items:baseline;color:var(--ink);font-size:.92rem;font-weight:540;line-height:1.32;padding:.48rem .08rem;text-decoration:none}
+.menu a:hover,.menu a:focus-visible{color:var(--green);text-decoration:underline}
+.menu span{font-size:.75rem;color:var(--muted);font-variant-numeric:tabular-nums;font-weight:550;min-width:1.18rem}
+aside .mail{font-size:.88rem}
+main{min-width:0;max-width:45.5rem}
+section{padding:2.3rem 0;border-top:1px solid var(--line)}
+section:first-child{padding-top:0;border-top:none}
+h2{display:flex;align-items:baseline;gap:.8rem;margin-bottom:1.2rem;font-size:clamp(1.43rem,2.4vw,1.88rem);font-weight:690;letter-spacing:-.033em;line-height:1.2}
+h2 span{color:var(--green);font-size:.86rem;letter-spacing:.02em;line-height:1.2;font-variant-numeric:tabular-nums;flex:none}
+h3{font-size:1.1rem;line-height:1.45;letter-spacing:-.015em;margin:1.5rem 0 .45rem}
+p+p,p+ul,ul+p,ul+ul{margin-top:.95rem}
+ul{padding-left:1.24rem;margin-bottom:0}
+li+li{margin-top:.65rem}
+li::marker{color:var(--green)}
+strong{font-weight:680}
+code{font: .92em ui-monospace,Consolas,monospace}
+.note{background:var(--pale);padding:1.2rem 1.3rem;border-radius:.95rem;margin-top:1.2rem;font-size:.98rem}
+.related{font-size:.935rem;color:var(--muted)}
+details{display:none}
+footer{padding:1.6rem .5rem 2.4rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.85rem;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media(max-width:54rem){
+ .wrap{width:min(42rem,92%)}
+ .top{padding:1rem .25rem}
+ .layout{display:block;padding:0 .45rem}
+ aside{display:none}
+ details{display:block;border-block:1px solid var(--line);margin:1.7rem .45rem 2rem}
+ summary{padding:1rem .15rem;cursor:pointer;letter-spacing:.04em}
+ .menu a{padding:.68rem .1rem;font-size:.96rem}
+ .head-mark{opacity:.07;width:51%;right:-6%;top:40%}
+ .head{border-radius:1.25rem}
+ section{padding:1.85rem 0}
+}
+@media(max-width:31rem){
+ body{font-size:1rem;line-height:1.62}
+ .brand{gap:.42rem;font-size:1.31rem}
+ .brand svg{width:2.14rem;height:2.14rem}
+ .lang a{font-size:.81rem;padding:.69rem .67rem}
+ h1{font-size:clamp(1.55rem,7.15vw,2.25rem);letter-spacing:-.04em}
+ .head{padding:1.45rem 1.18rem}
+ .head .date{font-size:.81rem}
+ .eyebrow{font-size:.77rem}
+}
+@media(prefers-color-scheme:dark){
+ :root{color-scheme:dark;--bg:#0e1e1b;--paper:#162e28;--ink:#edf5ef;--muted:#b3cbc0;--line:#344b43;--pale:#1b382f;--green:#b6e2b9}
+ .lang a[aria-current]{background:var(--lime);color:#173729}
+}
+@media print{
+ :root{--ink:#111;--green:#164b3d;--muted:#333;--line:#bbb;--bg:white}
+ body{font-size:10.5pt;line-height:1.42}
+ .layout,.wrap{display:block;margin:0;padding:0;width:100%;max-width:none}
+ main{max-width:none}
+ .lang,aside,details,footer a,.head-mark,.brand svg,.eyebrow svg{display:none}
+ .head,.top,.note{padding:0 0 .8rem;background:transparent;color:inherit}
+ .head p,.head .date,.eyebrow{color:inherit;font-size:inherit}
+ h1{font-size:22pt}
+ h2,h3{break-after:avoid}
+ h2{font-size:16pt}
+ section{padding:1rem 0}
+}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+<header>
+<div class="top">
+<div class="brand"><svg aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 108 108"><path fill="#236454" d="M0 0h108v108H0z"/><path fill="#dcefad" d="M30 75V32h22c16 0 25 7 25 20 0 12-9 19-25 19h-9V59h10c7 0 10-2 10-7 0-5-3-7-10-7H44v30zM51 64l14-1 15 19H63z"/></svg>Rost</div>
+<nav class="lang" aria-label="Limba paginii">
+<a href="privacy-ro.html" lang="ro" hreflang="ro" aria-current="page">Română</a>
+<a href="index.html" lang="en" hreflang="en">English</a>
+</nav>
+</div>
+<div class="head">
+<svg class="head-mark" aria-hidden="true" focusable="false" viewBox="0 0 320 320" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="22" y="22" width="276" height="276" rx="72" transform="rotate(28 160 160)"/><rect x="29" y="29" width="262" height="262" rx="69" transform="rotate(25 160 160)"/><rect x="36" y="36" width="248" height="248" rx="66" transform="rotate(22 160 160)"/><rect x="43" y="43" width="234" height="234" rx="63" transform="rotate(19 160 160)"/><rect x="50" y="50" width="220" height="220" rx="60" transform="rotate(16 160 160)"/><rect x="57" y="57" width="206" height="206" rx="57" transform="rotate(13 160 160)"/><rect x="64" y="64" width="192" height="192" rx="54" transform="rotate(10 160 160)"/><rect x="71" y="71" width="178" height="178" rx="51" transform="rotate(7 160 160)"/><rect x="78" y="78" width="164" height="164" rx="48" transform="rotate(4 160 160)"/><rect x="85" y="85" width="150" height="150" rx="45" transform="rotate(1 160 160)"/><rect x="92" y="92" width="136" height="136" rx="42" transform="rotate(-2 160 160)"/><rect x="99" y="99" width="122" height="122" rx="39" transform="rotate(-5 160 160)"/><rect x="106" y="106" width="108" height="108" rx="36" transform="rotate(-8 160 160)"/><rect x="113" y="113" width="94" height="94" rx="33" transform="rotate(-11 160 160)"/><rect x="120" y="120" width="80" height="80" rx="30" transform="rotate(-14 160 160)"/></svg>
+<div class="eyebrow"><svg aria-hidden="true" focusable="false" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 3.9 6v5.4c0 4.5 3.3 8.1 8.1 10.1 4.8-2 8.1-5.6 8.1-10.1V6z"/><path d="m8.5 11.6 2.3 2.4 4.8-5.1"/></svg>FructoseLabs · Rost</div>
+<h1>Politica de confidențialitate</h1>
+<p>Bugetul și documentele tale sunt analizate pe telefon. Aici afli ce păstrează Rost, ce date tehnice primesc serviciile externe și cum îți poți șterge datele.</p>
+<p class="date"><time datetime="2026-12-31">Actualizată la 31 decembrie 2026</time> · Rost 1.13.1</p>
+</div>
+<details><summary>Cuprins</summary><nav aria-label="Cuprins"><ol class="menu"><li><a href="#rost"><span aria-hidden="true">01</span>Despre Rost</a></li><li><a href="#budget"><span aria-hidden="true">02</span>Bugetul tău</a></li><li><a href="#import"><span aria-hidden="true">03</span>Importul fișierelor</a></li><li><a href="#notifications"><span aria-hidden="true">04</span>Notificări și plăți</a></li><li><a href="#retention"><span aria-hidden="true">05</span>Durata păstrării</a></li><li><a href="#ads"><span aria-hidden="true">06</span>Reclame</a></li><li><a href="#services"><span aria-hidden="true">07</span>Servicii externe</a></li><li><a href="#security"><span aria-hidden="true">08</span>Protecție și copii</a></li><li><a href="#delete"><span aria-hidden="true">09</span>Ștergerea datelor</a></li><li><a href="#rights"><span aria-hidden="true">10</span>Drepturile tale</a></li><li><a href="#contact"><span aria-hidden="true">11</span>Contact</a></li></ol></nav></details>
+</header>
+<div class="layout">
+<aside><nav aria-label="Cuprins"><div class="nav-title">Cuprins</div><ol class="menu"><li><a href="#rost"><span aria-hidden="true">01</span>Despre Rost</a></li><li><a href="#budget"><span aria-hidden="true">02</span>Bugetul tău</a></li><li><a href="#import"><span aria-hidden="true">03</span>Importul fișierelor</a></li><li><a href="#notifications"><span aria-hidden="true">04</span>Notificări și plăți</a></li><li><a href="#retention"><span aria-hidden="true">05</span>Durata păstrării</a></li><li><a href="#ads"><span aria-hidden="true">06</span>Reclame</a></li><li><a href="#services"><span aria-hidden="true">07</span>Servicii externe</a></li><li><a href="#security"><span aria-hidden="true">08</span>Protecție și copii</a></li><li><a href="#delete"><span aria-hidden="true">09</span>Ștergerea datelor</a></li><li><a href="#rights"><span aria-hidden="true">10</span>Drepturile tale</a></li><li><a href="#contact"><span aria-hidden="true">11</span>Contact</a></li></ol><a class="mail" href="mailto:fructoselabs@gmail.com">fructoselabs@gmail.com</a></nav></aside>
+<main>
+<section id="rost">
+<h2><span aria-hidden="true">01</span>Despre Rost</h2>
+<p><strong>FructoseLabs</strong> publică aplicația Android <strong>Rost: buget și cheltuieli</strong> (<code>ro.rost.buget</code>). Pentru prelucrările pe care le stabilim noi, FructoseLabs este operatorul datelor. Ne poți contacta pentru suport și confidențialitate la <a href="mailto:fructoselabs@gmail.com">fructoselabs@gmail.com</a>.</p>
+<p>Această politică acoperă aplicația, serviciile integrate, corespondența de suport și această pagină. Descrie inclusiv importul de poze și PDF-uri introdus în versiunea 1.13.0.</p>
+<p class="note"><strong>Tu alegi ce introduci.</strong> Poți ține bugetul fără cont Rost și fără conectare la bancă. Poți folosi introducerea manuală fără acces la notificările altor aplicații și fără să imporți vreun document. Rost nu inițiază plăți și nu îți cere parole bancare, PIN-uri sau coduri de autorizare.</p>
+</section>
+<section id="budget">
+<h2><span aria-hidden="true">02</span>Bugetul de pe telefon</h2>
+<p>Datele păstrate în spațiul privat al aplicației depind de funcțiile pe care le folosești.</p>
+<ul>
+<li>Venituri, cheltuieli, sume, date, solduri și ajustări, categorii, comercianți, descrieri, moneda și perioadele bugetului.</li>
+<li>Planuri, estimări, facturi, abonamente, economii, obiective, datorii, limite de credit, rate și rambursări. La împărțirea unei plăți pot apărea numele sau etichetele pe care le introduci pentru alte persoane.</li>
+<li>Notele lunare, până la trei versiuni anterioare ale fiecărei note, propuneri de verificat și corecturile din care aplicația învață reguli locale.</li>
+<li>Preferințe precum limba, tema, setările de protecție, data ultimei vizite și o referință cu sume și identificatori pentru comparațiile zilnice.</li>
+</ul>
+<p>Rost folosește aceste date pentru solduri, rapoarte, bugete zilnice, sugestii de categorii și simulări. Asistentul poate propune un plan folosind istoricul tău. Tu decizi dacă îl aplici. Calculele rulează local. FructoseLabs nu primește automat o copie a bugetului și nu ia decizii de creditare sau alte decizii cu efect juridic pe baza lui.</p>
+<p>Poți edita tranzacțiile și notele separat. Golirea completă și salvarea unei note elimină versiunile ei din bugetul curent. Tranzacțiile deja confirmate și copiile anterioare pot conține încă datele respective.</p>
+</section>
+<section id="import">
+<h2><span aria-hidden="true">03</span>Poze, extrase PDF și tabele</h2>
+<p>Poți alege un fișier Excel (.xlsx), CSV, o poză, o captură de ecran sau un PDF. Poți trimite o imagine ori un PDF către Rost prin meniul de distribuire Android. Rost citește fișierul ales fără să ceară acces la întreaga galerie sau la cameră. Dacă fișierul se află în cloud, furnizorul ales îl poate descărca pe dispozitiv.</p>
+<p>Rost citește pe telefon textul, poziția elementelor, rândurile și coloanele pentru a identifica datele, descrierile, comercianții, sumele, valutele, tipul tranzacțiilor și categoriile. Pentru poze și pagini scanate, modelul Google ML Kit de recunoaștere a textului este inclus în aplicație și funcționează offline.</p>
+<p><strong>Rost nu încarcă fișierele, imaginile, textul extras sau rezultatele recunoașterii pe serverele FructoseLabs ori Google pentru analiză.</strong> În timpul citirii folosește memoria și, când este necesar, spațiu temporar privat. Nu păstrează o copie a documentului după analiză. Originalul rămâne la sursă.</p>
+<p>Înainte să salvezi, poți verifica și corecta propunerile. Posibilele dubluri sunt semnalate. După confirmare, în buget pot rămâne datele selectate, inclusiv descrieri, identificatori calculați pentru depistarea dublurilor, categorii și asocieri de coloane. Un text din extras poate apărea în descrierea salvată. Verifică-l și elimină detaliile inutile.</p>
+<h3>Date tehnice despre recunoaștere</h3>
+<p>Google ML Kit poate trimite către Google informații despre dispozitiv, sistem, aplicație și versiunea funcției, identificatori de instalare, configurația procesării, formatul și rezoluția imaginii, dimensiunile datelor de intrare și ieșire, tipurile de evenimente, erorile și timpii de procesare. Google le folosește pentru diagnosticare, statistici de utilizare și îmbunătățirea serviciului. Acest trafic tehnic poate avea loc când există internet. Google precizează că aceste date sunt criptate în tranzit și că ML Kit nu le transmite altor terți.</p>
+<p class="related"><a href="https://developers.google.com/ml-kit/terms">Confidențialitatea Google ML Kit</a> · <a href="https://developers.google.com/ml-kit/android-data-disclosure">Date tehnice pe Android</a></p>
+</section>
+<section id="notifications">
+<h2><span aria-hidden="true">04</span>Notificări și plăți detectate</h2>
+<p><strong>Notarea rapidă.</strong> Dacă o activezi, poți scrie suma și, opțional, comerciantul în notificarea Rost. Răspunsul salvează cheltuiala și modifică soldul. Această opțiune folosește notificarea Rost, fără a necesita acces la celelalte notificări.</p>
+<p><strong>Detectarea plăților.</strong> Este oprită inițial. O activezi separat în Rost, alegi aplicațiile sursă și acorzi accesul special în Android. Lista este alcătuită local din aplicațiile vizibile cu pictogramă de lansare. Rost reține sursele selectate și momentul activării.</p>
+<p>Permisiunea Android permite acces larg la notificări, care pot conține informații sensibile. Rost verifică sursa înainte să analizeze conținutul. La sursele alese, procesează temporar pe telefon titlul, textul obișnuit sau extins și liniile de text pentru a distinge plata de sold, comision și echivalent valutar. Rost nu monitorizează NFC-ul, nu accesează direct SMS-urile, agenda sau contul bancar și nu trimite online conținutul notificărilor. Funcția automată nu păstrează textul lor original.</p>
+<p>După o întrerupere, Rost poate reverifica până la 128 de notificări încă active la fiecare trecere, din ultimele 24 de ore, primite după activare și selectarea sursei. O notificare ștearsă sau ascunsă poate să nu mai fie disponibilă.</p>
+<p><strong>Verificare și salvare.</strong> Plățile eligibile în moneda bugetului apar inițial ca propuneri. Dacă activezi separat salvarea automată, Rost poate înregistra plăți clare de la comercianți pentru care ai confirmat o categorie. Cazurile incerte, posibilele dubluri și posibilele asocieri cu obligații planificate necesită verificare. Rezultatele pot fi inexacte. Poți corecta sau șterge tranzacțiile din Activitate.</p>
+<p>Poți opri detectarea, schimba sursele și șterge regulile în Rost. Poți revoca separat accesul la notificări în setările Android. Oprirea detectării nu șterge tranzacțiile, propunerile deja salvate sau regulile confirmate.</p>
+</section>
+<section id="retention">
+<h2><span aria-hidden="true">05</span>Ce rămâne după detectare</h2>
+<ul>
+<li><strong>Propuneri și tranzacții.</strong> Pot conține suma, comerciantul identificat, data, categoria, originea, un identificator tehnic și eventual un marcaj de dublură. Până la 500 de propuneri pot rămâne până la verificare, ștergere sau resetare. Tranzacțiile confirmate rămân în buget până le ștergi sau înlocuiești bugetul.</li>
+<li><strong>Procesare amânată.</strong> O coadă locală separată poate păstra până la 500 de înregistrări cu sursa, momentul, suma, moneda, comerciantul și date despre eligibilitate și reîncercări. Elementele sunt eliminate după procesare, la oprirea detectării sau, după șapte zile, la următoarea prelucrare.</li>
+<li><strong>Prevenirea dublurilor.</strong> Un registru separat păstrează cel mult 2.000 de identificatori calculați și momentele procesării. Intrările mai vechi de șapte zile sunt eliminate la următoarea prelucrare. Identificatorii legați direct de tranzacții sau propuneri rămân cu acestea.</li>
+<li><strong>Formate învățate.</strong> Pentru ultimul caz neclar pot rămâne sursa, momentul și maximum șase valori cu monedele lor. Cazul expiră după 24 de ore și este eliminat la următoarea accesare sau la dezactivare. Rost poate reține până la 40 de reguli de format aprobate de tine. Poți șterge regulile sau reseta datele.</li>
+<li><strong>Starea funcției.</strong> Rost păstrează local ultimul cod de stare și ora lui, fără textul notificării, sumă ori comerciant. La repornirea telefonului sau actualizare, Rost poate restabili notificarea rapidă dacă ai activat-o.</li>
+</ul>
+</section>
+<section id="ads">
+<h2><span aria-hidden="true">06</span>Reclame și preferințe</h2>
+<p>Rost afișează bannere prin Google AdMob în Acasă, Rapoarte, Plan lunar și Tranzacții. Google User Messaging Platform (UMP) verifică la pornire dacă trebuie afișat un mesaj de confidențialitate și gestionează opțiunile tale. Rost solicită reclame când UMP permite acest lucru, inclusiv pe baza unei alegeri anterioare valabile.</p>
+<p>Google Mobile Ads poate colecta datele de mai jos și le poate partaja cu partenerii publicitari pentru afișarea reclamelor, măsurare, analiză și prevenirea fraudei.</p>
+<ul>
+<li>Adresa IP, din care poate fi dedusă locația aproximativă. Rost nu cere permisiunea GPS pentru reclame.</li>
+<li>Interacțiuni cu aplicația și anunțurile, precum deschideri, atingeri și vizualizări.</li>
+<li>Diagnostice, inclusiv timpi de pornire, blocări, jurnale de erori și consum de energie.</li>
+<li>Identificatori ai dispozitivului sau aplicației, inclusiv ID-ul publicitar Android și identificatorul unui grup de aplicații, când sunt disponibili, precum și alți identificatori asociați conturilor de pe dispozitiv, dacă se aplică.</li>
+</ul>
+<p>Rost nu include date din buget, note, documente, lista de aplicații alese, comercianți sau notificări în cererile de reclame. Aplicația aplică protecțiile Google pentru adolescenți tuturor cererilor și limitează conținutul reclamelor la nivelul PG. Nu îți cere vârsta sau data nașterii.</p>
+<p>Unde sunt disponibile, folosește <strong>Setări și backup → Opțiuni de confidențialitate pentru reclame</strong>. Poți reseta sau șterge ID-ul publicitar din Android. Restricționarea personalizării poate lăsa active reclame limitate și anumite prelucrări tehnice. Google gestionează datele sale conform propriilor politici.</p>
+<p class="related"><a href="https://policies.google.com/technologies/partner-sites?hl=ro">Cum folosește Google datele din aplicații</a> · <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Date folosite de AdMob</a> · <a href="https://policies.google.com/privacy?hl=ro">Politica Google</a></p>
+</section>
+<section id="services">
+<h2><span aria-hidden="true">07</span>Curs valutar și servicii externe</h2>
+<p><strong>Curs valutar.</strong> Când ceri o conversie online, Rost trimite prin HTTPS la <a href="https://frankfurter.dev/">Frankfurter</a> codurile celor două monede. Sumele și celelalte date financiare rămân pe telefon. Poți introduce manual cursul. Infrastructura serviciului vede adresa IP și date tehnice ale cererii.</p>
+<p>Frankfurter descrie un server în UE, fără jurnale obișnuite de cereri. Cererile incorecte pot lăsa temporar IP-ul într-un jurnal de erori. <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> poate procesa IP-ul pentru distribuirea răspunsurilor și protecția împotriva atacurilor, inclusiv în afara UE.</p>
+<p><strong>Pagina de față.</strong> Când o deschizi, browserul contactează GitHub Pages. GitHub înregistrează IP-ul vizitatorilor pentru securitate. FructoseLabs nu adaugă reclame, scripturi de analiză sau formulare pe această pagină. Linkurile externe deschid site-urile furnizorilor, care au propriile politici. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Politica GitHub</a>.</p>
+</section>
+<section id="security">
+<h2><span aria-hidden="true">08</span>Protecție și copii de siguranță</h2>
+<p>Registrul principal este un fișier JSON în spațiul privat al aplicației. Rost nu îi aplică o criptare proprie. Securitatea telefonului contează. În <strong>Setări și backup → Protecția aplicației</strong> poți activa blocarea oferită de Android. Sistemul verifică biometria sau codul dispozitivului. Rost primește rezultatul, fără amprenta, imaginea feței sau codul tău.</p>
+<ul>
+<li><strong>Widgeturi și alerte.</strong> Widgeturile pot afișa solduri, sume zilnice și scadențe. Le poți ascunde. Blocarea Rost ascunde automat sumele din widgeturi. Verifică și ce notificări permite Android pe ecranul blocat.</li>
+<li><strong>Copii locale automate.</strong> Dacă le activezi, Rost păstrează până la trei copii recente criptate pe același dispozitiv, folosind o cheie din Android Keystore. Dezactivarea opțiunii elimină aceste copii. Copierea automată standard a datelor aplicației prin Android este dezactivată.</li>
+<li><strong>Export manual.</strong> Copia JSON poate include întregul buget, note și istoric, propuneri, categorii și reguli asociate. CSV conține tranzacții. Rost nu criptează fișierele exportate manual. Alegi destinația prin Android. Un furnizor cloud sau un destinatar ales de tine gestionează copia primită. Restaurarea unui JSON poate înlocui bugetul curent.</li>
+</ul>
+<p>Conexiunile de date ale aplicației și serviciilor Google descrise aici sunt criptate în tranzit. Aceasta nu protejează un export pe care îl trimiți mai departe. Păstrează copiile într-un loc sigur.</p>
+</section>
+<section id="delete">
+<h2><span aria-hidden="true">09</span>Ștergerea datelor</h2>
+<p>Poți modifica sau elimina înregistrările din aplicație. Pentru a șterge bugetul, urmează pașii de mai jos.</p>
+<ol>
+<li>Deschide <strong>Setări și backup → Șterge toate datele</strong> și confirmă. Se șterg datele bugetului, propunerile și copiile locale. Se oprește detectarea și se elimină selecțiile, regulile și coada locală de captură.</li>
+<li>Din setările Android poți revoca accesul la notificări, șterge spațiul de stocare al aplicației sau dezinstala Rost. Ștergerea spațiului de stocare elimină și preferințele locale care pot rămâne după resetarea bugetului.</li>
+<li>Șterge separat documentele originale și exporturile din Fișiere, Galerie, cloud sau de la destinatarii aleși. O copie mai veche poate conține date deja șterse din Rost.</li>
+</ol>
+<p>FructoseLabs nu are acces de la distanță la buget. Nu există un cont Rost de închis. Ștergerea locală nu elimină automat informațiile deja prelucrate de serviciile externe. Pentru acestea se aplică opțiunile și termenele furnizorilor.</p>
+</section>
+<section id="rights">
+<h2><span aria-hidden="true">10</span>Temeiuri și drepturile tale</h2>
+<p>Unde se aplică Regulamentul general privind protecția datelor (RGPD), temeiul depinde de scop și de rolul fiecărui furnizor. Pentru prelucrările pe care le stabilim, temeiurile de mai jos se aplică în funcție de situație.</p>
+<ul>
+<li>Furnizarea serviciului solicitat, pentru operațiunile necesare gestionării bugetului și funcțiilor pe care le alegi (art. 6 alin. 1 lit. b).</li>
+<li>Consimțământul pentru prelucrările opționale care îl cer, inclusiv folosirea anumitor identificatori sau tehnologii publicitare unde este necesar (lit. a). Poți retrage acordul pentru viitor, fără a afecta prelucrarea anterioară. O permisiune Android este un control tehnic separat.</li>
+<li>Interesele legitime de a răspunde solicitărilor, a menține siguranța și funcționarea serviciului, a diagnostica erori și a preveni fraude, în măsura permisă de lege și dacă drepturile tale nu prevalează (lit. f). Când legea impune o anumită prelucrare, temeiul este obligația legală (lit. c).</li>
+</ul>
+<p>Furnizorii pot opera în afara Spațiului Economic European, inclusiv în SUA. În funcție de serviciu se pot aplica decizii de adecvare sau garanții precum clauzele contractuale standard. Găsești detalii în <a href="https://policies.google.com/privacy/frameworks?hl=ro">cadrul Google pentru transferuri</a> și în politicile furnizorilor. Termenele lor depind de scopul tehnic, setările folosite și obligațiile legale. Vezi și <a href="https://policies.google.com/technologies/retention?hl=ro">păstrarea datelor de către Google</a>. Ne poți scrie pentru detalii despre garanțiile aplicabile.</p>
+<p>În condițiile legii, poți cere acces, rectificare, ștergere, restricționare sau portabilitate. Te poți opune prelucrării bazate pe interese legitime. Scrie la <a href="mailto:fructoselabs@gmail.com">fructoselabs@gmail.com</a> pentru datele pe care le gestionăm. Poți depune o plângere la autoritatea de supraveghere competentă, inclusiv la <a href="https://www.dataprotection.ro/?page=Plangeri&amp;lang=ro">ANSPDCP în România</a>.</p>
+</section>
+<section id="contact">
+<h2><span aria-hidden="true">11</span>Contact și actualizări</h2>
+<p>Dacă ne scrii prin e-mail, FructoseLabs primește prin Gmail adresa ta, mesajul și eventualele atașamente. Folosim aceste informații pentru a răspunde și a soluționa solicitarea. După soluționare ștergem mesajele, răspunsurile și atașamentele, inclusiv din coș, fără arhivă de suport. Furnizorii de e-mail gestionează separat copiile tehnice conform propriilor politici.</p>
+<p>Nu trimite extrase complete, fotografii ale cardurilor, copii de siguranță, parole sau coduri. Dacă ne arăți o problemă, folosește un exemplu fictiv sau ascunde toate detaliile personale.</p>
+<p>Publicăm modificările aici și actualizăm data de la începutul paginii. Când este necesar, adăugăm informații în aplicație și solicităm o nouă alegere înaintea schimbării.</p>
+<p class="note"><strong>FructoseLabs · Contact pentru Rost</strong><br><a href="mailto:fructoselabs@gmail.com">fructoselabs@gmail.com</a></p>
+</section>
+</main>
+</div>
+<footer><span>Rost · FructoseLabs · Android</span><a href="#top">Înapoi sus ↑</a></footer>
+</div>
+</body>
 </html>
